@@ -6,7 +6,7 @@ Insbesondere Fachbegriffe sollten in die Kategorie(n) eingeordnet werden, in die
 
 ## Ober- und Unterbegriffe
 
-Ein Begriff A ist Unterbegriff von B, wenn man sagen kann "A ist ein B". Beispiel: "ein Fahrrad ist ein Fahrzeug". In OpenThesaurus wird der Oberbegriff angegeben, die andere Richtung ("Fahrzeug hat den Unterbegriff Fahrrad") ergibt sich automatisch. Oberbegriffe sollten immer zur gleichen Wortart (Verb/Nomen/Adjektiv) gehören. Damit ergibt sich auch schon, dass nicht jeder Begriff einen Oberbegriff hat, denn speziell für viele Verben und Adjektive ist es schwierig, einen sinnvollen Ist-Ein-Satz zu formulieren (z.B. "_schön_ ist ein _???_").
+Ein Begriff A ist Unterbegriff von B, wenn man sagen kann "A ist ein B". Beispiel: "ein Fahrrad ist ein Fahrzeug". In OpenThesaurus wird der Oberbegriff angegeben, die andere Richtung ("Fahrzeug hat den Unterbegriff Fahrrad") ergibt sich automatisch. Oberbegriffe gehören meistens zur gleichen Wortart (Verb/Nomen/Adjektiv). Damit ergibt sich auch schon, dass nicht jeder Begriff einen Oberbegriff hat, denn speziell für viele Verben und Adjektive ist es schwierig, einen sinnvollen Ist-Ein-Satz zu formulieren (z.B. "_schön_ ist ein _???_").
 
 In Fachgebieten wie Botanik und Zoologie sollte vermieden werden, die gesamte Taxonomie zu erfassen, nur um den genauesten Oberbegriff abbilden zu können. Dafür ist Wikipedia der bessere Ort.
 
