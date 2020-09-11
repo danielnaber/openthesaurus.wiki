@@ -34,3 +34,6 @@ Eigennamen sollten sehr sparsam eingetragen werden. In Ordnung ist das Eintragen
 Grundsätzlich gehören in OpenThesaurus, wie in jedes Lexikon, eigentlich nur Grundformen. Also bei Verben der Infinitiv (z.B. _gehen_), bei Adjektiv die nicht-gesteigerte Form (z.B. _schön_) und bei Nomen Singular/Nominativ (z.B. _Haus_). Besteht schon eine Synonymgruppe mit Adjektiven (z.B. _laufen_, _rennen_), sollte die gleiche Gruppe nicht noch einmal als Partizip (_laufend_, _rennend_) eingetragen werden. Es gibt mindestens folgende Ausnahmen:
 * Wörter, die nur im Plural existieren, werden natürlich auch so eingetragen (z.B. _Ferien_, _Eltern_)
 
+### Abkürzungen
+
+Ergänzungen wie *jemanden* oder *an jemanden* wie in "(jemanden) belangen" oder "(an jemanden) glauben" sollten eingeklammert und ausgeschrieben werden.
